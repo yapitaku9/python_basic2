@@ -4,6 +4,7 @@
 # 最小値: 1
 # 平均値: 6
 
+
 def main():
     # データの入力を受け取る
     input_str = input("データを入力してください（スペース区切り）＞")
@@ -37,11 +38,11 @@ def main():
 
         return average
 
-
     print(f"合計値: {calculate_sum(numbers)}")
     print(f"最大値: {calculate_max(numbers)}")
     print(f"最小値: {calculate_min(numbers)}")
     print(f"平均値: {calculate_ave(numbers)}")
+
 
 if __name__ == "__main__":
     main()
